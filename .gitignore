@@ -1,0 +1,11 @@
+
+/.vscode
+/__pycache__
+/database
+/model/__pycache__
+/model/__pycache__
+*.pyc
+/model/__pycache__
+/schemas/__pycache__
+*.pyc
+*.pyc
