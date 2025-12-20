@@ -1,4 +1,4 @@
-# Media Archive API
+# Media Fetch API
 
 A RESTful API built with Flask for managing media consumption tracking. This API provides endpoints for managing media items (books, movies, manga, anime, series), comments, and integration with external APIs for fetching media information.
 
@@ -539,4 +539,5 @@ This project is for educational purposes as part of the PUC-RJ post-graduation c
 - [Flask Documentation](https://flask.palletsprojects.com/)
 - [SQLAlchemy Documentation](https://docs.sqlalchemy.org/)
 - [Jikan API Documentation](https://docs.api.jikan.moe/)
+
 - [Open Library API Documentation](https://openlibrary.org/developers/api)
