@@ -184,7 +184,6 @@ def add_comment(form: CommentSchema):
     """Add a new comment to a registered media in the database identified by id
     
     Return a representation of the comment added."""
-    print(form)
     media_id  = form.media_id
     session = Session()
     media = session.query(Media).filter(Media.id == media_id).first()
